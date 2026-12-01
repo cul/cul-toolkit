@@ -117,22 +117,23 @@
 
                         <aside class="col-md-4 order-first p-2 border rounded align-self-start">
                             <div class="thumbnails">
-                                <div class="">
-                                    <a href="#" data-bs-toggle="modal" data-bs-target="#fullscreenModal" aria-label="Look closer in the Viewer"><img alt="" 
+                                <div class="position-relative">
+                                    <a href="#" data-bs-toggle="modal" data-bs-target="#fullscreenModal"
+                                        aria-label="Look closer in the Viewer">
+                                        <img alt=""
                                             src="https://triclops.library.columbia.edu/iiif/2/standard/cul:8sf7m0chcp/full/768,/0/default.jpg"
-                                            class="img-fluid"></a>
-                                    <div class="py-2 d-flex justify-content-between">
+                                            class="img-fluid">
+                                    </a>
+                                    <div class="position-absolute top-0 end-0 m-2">
                                         <button type="button"
-                                            class="btn btn-sm text-success-emphasis bg-success-subtle rounded-pill border-success-subtle"
+                                            class="btn btn-sm text-success-emphasis bg-success-subtle rounded-pill border-success-subtle "
                                             data-bs-toggle="modal" data-bs-target="#fullscreenModal">Look closer <i
                                                 class="fa-duotone fa-solid fa-expand-wide"></i></button>
-                                        <button type="button" class="btn btn-sm btn-outline-info text-info-emphasis"
-                                            data-bs-toggle="modal" data-bs-target="#downloadModal">Fun options <i
-                                                class="fa-duotone fa-light fa-person-pinball"></i></button>
                                     </div>
+
                                 </div>
 
-                                <div class="thumbnail-container">
+                                <div class="thumbnail-container mt-2">
                                     <div class="row row-cols-3 g-1">
                                         <div class="col">
                                             <img alt="" role="presentation" class="img-thumbnail"
@@ -160,9 +161,13 @@
                                                 class="mui-1aq2yar-IIIFThumbnail-label small">Lorem 5</span>
                                         </div>
                                         <div class="col">
-                                            <img alt="" role="presentation" class="img-thumbnail"
-                                                src="https://triclops.library.columbia.edu/iiif/2/featured/cul:8sf7m0chcp/full/!256,256/0/default.jpg"><span
-                                                class="mui-1aq2yar-IIIFThumbnail-label small">Lorem 3</span>
+                                            <a href="#" class="link-primary"
+                                                data-bs-toggle="modal" data-bs-target="#fullscreenModal"
+                                                aria-label="See more in the Viewer" title="Click to see more in the Viewer">
+                                                <div class="ratio ratio-1x1 border border-primary-subtle rounded">
+                                                    <div class="d-flex align-items-center justify-content-center">+1312</div>
+                                                </div>
+                                            </a>
                                         </div>
                                     </div>
                                 </div>
