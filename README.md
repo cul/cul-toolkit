@@ -316,6 +316,7 @@ dist/
 │   ├── columbia_crown_logo-square-135x135.svg
 │   ├── cul-main-menu.json
 │   ├── cul-text-logo.svg
+│   ├── cu-blue-logo.svg
 │   ├── favicon.ico
 │   ├── main.css
 │   └── main.js
