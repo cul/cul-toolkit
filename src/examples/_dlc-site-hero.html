@@ -16,6 +16,59 @@
         </section>
     </div>
 </nav>
-{{#if searchHero }}
-{{> _searchhero }}
-{{/if}}
+
+<nav id="search-hero"
+    class="navbar navbar-expand-md navbar-light {{#unless searchHeroBgColor}}bg-light{{else}}{{searchHeroBgColor}}{{/unless}} py-0 {{{ searchHeroNavAddClasses }}}">
+    <div class="container">
+        <div data-id="hero-search" class="mx-auto col-8 col-md-6 {{{ heroSearchAddClasses }}}">
+
+            <form action="/search" method="get" class="mb-3">
+
+                <div class="input-group">
+
+                    {{#if searchHeroSourceSwitcher }}
+                    <button class="btn btn-light border-secondary dropdown-toggle d-inline-flex align-items-center"
+                        type="button" id="searchSourceDropdown" data-bs-toggle="dropdown" aria-expanded="false"
+                        aria-label="Search source" title="Select search source">
+                        <span class="d-md-none">
+                            <i class="fa-duotone fa-light fa-database" aria-hidden="true"></i>
+                        </span>
+                        <span class="d-none d-md-inline small">Source</span>
+                    </button>
+
+                    <ul class="dropdown-menu" aria-labelledby="searchSourceDropdown">
+                        <li>
+                            <button class="dropdown-item active" type="button" data-source="source1"
+                                data-placeholder="Searching the entire DLC...">
+                                Search the entire DLC
+                            </button>
+                        </li>
+                        <li>
+                            <button class="dropdown-item" type="button" data-source="source2"
+                                data-placeholder="Searching only This Collection...">
+                                Search only This Collection
+                            </button>
+                        </li>
+                    </ul>
+
+                    <input type="hidden" name="source" id="searchSource" value="source1">
+                    {{/if}}
+
+                    <input type="search" class="form-control border-secondary" name="q" id="searchQuery"
+                        placeholder="Searching the entire DLC..." aria-label="Search terms">
+                    <button class="btn btn-light border-secondary" type="reset"
+                        title="Clear search{{#if searchHeroSourceSwitcher }}, reset source{{/if}}"
+                        aria-label="Clear search{{#if searchHeroSourceSwitcher }}, reset source{{/if}}">
+                        <i class="fa-regular fa-arrow-rotate-left"></i>
+                    </button>
+
+                    <button class="btn btn-primary border-secondary" type="submit" aria-label="Search">
+                        <i class="fa-regular fa-magnifying-glass"></i>
+                    </button>
+
+                </div>
+            </form>
+
+        </div>
+    </div>
+</nav>
